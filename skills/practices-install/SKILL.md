@@ -1,6 +1,6 @@
 ---
 name: practices-install
-description: Install or update the curated best practices from github.com/hekonsek/practices into the current project (default specs/practices). Copies upstream practices verbatim, merges upstream updates without overriding local edits, and never re-adds practices that were deleted locally. Use when asked to install, add, sync, update, or upgrade practices in a project.
+description: Install or update the curated best practices into the current project. Copies upstream practices verbatim, merges upstream updates without overriding local edits, and never re-adds practices that were deleted locally. Use when asked to install, add, sync, update, or upgrade practices in a project.
 ---
 
 # Install practices
@@ -8,6 +8,8 @@ description: Install or update the curated best practices from github.com/hekons
 Installs the practices from the `practices/` directory of
 https://github.com/hekonsek/practices into the current project, or updates
 an existing installation.
+
+Default installation directory is `specs/practices`. If an existing installation is found, it will be used instead.
 
 Rules that override everything below:
 
@@ -151,16 +153,6 @@ Compare local practice version with upstream version. Merge the changes, resolvi
 
 ### 6. Report and clean up
 
-Delete the temporary clone (`rm -rf "$UP_TMP"`). Then give the user a summary:
-
-- The upstream commit (`$UP_SHA`) and the installation directory (`$DEST`).
-- **New**: practices that were installed.
-- **Updated**: pristine copies that were updated to the latest version.
-- **Merged**: practices with local changes kept and upstream changes added. List
-  the upstream hunks that were dropped because they conflicted with local edits.
-- **Skipped (deleted locally)**: practices that weren't reinstalled. For each,
-  give the evidence: the commit that deleted it, or the timestamp comparison.
-  Tell the user they can ask to have a skipped practice reinstalled.
-- **Unchanged** and **local-only**: show these as counts.
+Show report.
 
 Leave everything uncommitted so the user can review it with `git diff` / `git status`.
