@@ -1,3 +1,4 @@
+<!-- id: 01a22c49-9f1e-72f5-ba16-da29220267b4 -->
 # Architecture Decision Records (ADR)
 
 Status: 🟢
