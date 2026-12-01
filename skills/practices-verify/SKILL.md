@@ -9,7 +9,9 @@ This skill performs verification only and doesn't change the project files or co
 
 ## Output
 
-Skill should output a summary of the verification results. Result should be in the form of a table. Each row of a table should cover one practice. Practice compliance level should be expressed in % and color (red, yellow, green) depending on the level of compliance.
+Skill should output a summary of the verification results. Result should be in the form of a table.
+
+ Each row of a table should cover one practice. Practice compliance level should be expressed in % and color (red, yellow, green) depending on the level of compliance. Sort rows by compliance level in ascending order. Don't include findings in summary table (user can ask abou them separately). 
 
 Don't cover removed practicies.
 
