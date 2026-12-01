@@ -15,6 +15,6 @@ Skill should output a summary of the verification results. Result should be in t
 
 Don't cover removed practicies.
 
-Don't print suggestions for fixes. Instead ask if you should display them.
+Don't print findings and suggestions for fixes. Instead ask if you should display them.
 
 Also display summary of the overall compliance level (expressed in % and color).
