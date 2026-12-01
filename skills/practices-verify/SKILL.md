@@ -9,9 +9,10 @@ This skill performs verification only and doesn't change the project files or co
 
 ## Output
 
-Skill should output a summary of the verification results, indicating which best practices are being followed and which are not. The output may include:
+Skill should output a summary of the verification results. Result should be in the form of a table. Each row of a table should cover one practice. Practice compliance level should be expressed in % and color (red, yellow, green) depending on the level of compliance.
 
-- A list of practices that are correctly implemented.
-- A list of practices that are missing or incorrectly implemented.
-- Recommendations for fixing any issues found.
-- Overall status indicating whether the project meets the required best practices.
+Don't cover removed practicies.
+
+Don't print suggestions for fixes. Instead ask if you should display them.
+
+Also display summary of the overall compliance level (expressed in % and color).
